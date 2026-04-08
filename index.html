@@ -1,57 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Golf Blog</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greenside Stories</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7f6;
+}
+
+/* HEADER */
+header {
+    background: url('https://images.unsplash.com/photo-1519677100203-a0e668c92439') center/cover no-repeat;
+    height: 60vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* NAV */
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #1f7a3a;
+    font-weight: 600;
+}
+
+/* CONTENT */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+.post h2 {
+    margin-top: 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f7a3a;
+    color: white;
+}
+</style>
 </head>
+
 <body>
-    <header>
-        <h1>My Golf Blog</h1>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="home">
-            <h2>Welcome to My Golf Blog</h2>
-            <p>Sharing tips, stories, and insights from the golf course.</p>
-            <article>
-                <h3>Improving Your Swing: Tips for Beginners</h3>
-                <p class="date">Posted on April 7, 2026</p>
-                <p>Golf is a game of precision and patience. Here are some basic tips to help beginners improve their swing...</p>
-                <a href="#">Read more</a>
-            </article>
-            <article>
-                <h3>Best Golf Courses in the Area</h3>
-                <p class="date">Posted on April 6, 2026</p>
-                <p>Exploring the top golf courses nearby. From challenging layouts to scenic views...</p>
-                <a href="#">Read more</a>
-            </article>
-            <article>
-                <h3>Golf Equipment Reviews</h3>
-                <p class="date">Posted on April 5, 2026</p>
-                <p>A look at the latest golf clubs and accessories. Which ones are worth your investment?</p>
-                <a href="#">Read more</a>
-            </article>
-        </section>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I'm a passionate golfer who loves sharing experiences and advice with fellow enthusiasts.</p>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: golfblog@example.com</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 My Golf Blog. All rights reserved.</p>
-    </footer>
-    <script src="script.js"></script>
+
+<header>
+    <h1>Greenside Stories</h1>
+    <p>Real golf insights from a caddie</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Blog</a>
+    <a href="#">About</a>
+</nav>
+
+<div class="container">
+
+    <div class="post">
+        <h2>What It's Really Like Being a Caddie</h2>
+        <p>Most golfers think caddying is just carrying a bag… it’s way more than that.</p>
+    </div>
+
+    <div class="post">
+        <h2>5 Mistakes Amateur Golfers Make</h2>
+        <p>These mistakes cost you strokes every single round...</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Greenside Stories</p>
+</footer>
+
 </body>
 </html>
